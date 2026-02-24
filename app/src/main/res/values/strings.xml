@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Sports Catalog</string>
+
+
+    <string name="sport_boxing">Бокс</string>
+    <string name="sport_football">Футбол</string>
+    <string name="sport_basketball">Баскетбол</string>
+    <string name="sport_tennis">Теннис</string>
+    <string name="sport_volleyball">Волейбол</string>
+    <string name="sport_swimming">Плавание</string>
+    <string name="sport_running">Бег</string>
+    <string name="sport_gymnastics">Гимнастика</string>
+    <string name="sport_judo">Дзюдо</string>
+    <string name="sport_cycling">Велоспорт</string>
+
+
+    <string name="desc_boxing">Бой на ринге с использованием кулаков. Требует выносливости и техники. Количество игроков: 2</string>
+    <string name="desc_football">Командная игра с мячом, цель - забить гол в ворота соперника. Количество игроков: 22</string>
+    <string name="desc_basketball">Игра с мячом, цель - забросить мяч в кольцо соперника. Количество игроков: 10</string>
+    <string name="desc_tennis">Игра с ракетками и мячом через сетку. Количество игроков: 2 или 4</string>
+    <string name="desc_volleyball">Командная игра с мячом через высокую сетку. Количество игроков: 12</string>
+    <string name="desc_swimming">Преодоление водных дистанций разными стилями. Количество участников: до 8 на дорожку</string>
+    <string name="desc_running">Бег на различные дистанции, от спринта до марафона. Количество участников: до 12</string>
+    <string name="desc_gymnastics">Выполнение акробатических и танцевальных элементов. Индивидуальный вид спорта</string>
+    <string name="desc_judo">Японское боевое искусство, основанное на бросках и захватах. Индивидуальный вид спорта</string>
+    <string name="desc_cycling">Гонки на велосипедах по шоссе или треку. Количество участников: до 30</string>
+</resources>
